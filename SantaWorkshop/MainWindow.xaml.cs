@@ -1,3 +1,4 @@
+using SantaWorkshop.ViewModels;
 using System.Windows;
 
 namespace SantaWorkshop
@@ -7,6 +8,9 @@ namespace SantaWorkshop
         public MainWindow()
         {
             InitializeComponent();
+            MainViewModel viewModel = new MainViewModel();
+            DataContext = viewModel;
+
         }
     }
 }
